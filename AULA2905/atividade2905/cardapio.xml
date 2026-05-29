@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<cardapio>
+    <prato>
+        <codigo>1</codigo>
+        <nome>X-Burger</nome>
+        <descricao>Hambúrguer com queijo e salada</descricao>
+        <valor>25.90</valor>
+    </prato>
+
+    <prato>
+        <codigo>2</codigo>
+        <nome>Pizza Calabresa</nome>
+        <descricao>Pizza grande de calabresa com cebola</descricao>
+        <valor>49.90</valor>
+    </prato>
+
+    <prato>
+        <codigo>3</codigo>
+        <nome>Lasanha Bolonhesa</nome>
+        <descricao>Lasanha recheada com molho bolonhesa</descricao>
+        <valor>34.90</valor>
+    </prato>
+</cardapio>
